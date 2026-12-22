@@ -1,18 +1,18 @@
-* { box-sizing: border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap'); * { box-sizing: border-box; }
 :root {
-  --ink: #344F3D;
-  --muted: #68736a;
-  --olive: #829477;
-  --sage: #dfe5d8;
+  --ink: #35634F;
+  --muted: #68776D;
+  --olive: #70BD9E;
+  --sage: #B8C9A9;
   --cream: #F4F0E5;
   --paper: #FBF9F2;
-  --clay: #B96F45;
-  --line: #D9D8C9;
+  --clay: #D09F2F;
+  --line: #D9DDD2;
   --maiz: #E8C66A;
   --serif: "Playfair Display", Georgia, serif;
-  --sans: "DM Sans", Arial, sans-serif;
+  --sans: "Open Sans", Arial, sans-serif;
 }
-  --serif: "Playfair Display", Georgia, serif; --sans: "DM Sans", Arial, sans-serif;
+  --serif: "Playfair Display", Georgia, serif; --sans: "DM Sans", Open, sans-serif;
 }
 html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); line-height: 1.65; }
@@ -155,4 +155,65 @@ h1 em { color: var(--olive); font-weight: 400; }
 .nav a:hover,
 .text-link:hover {
   color: var(--clay);
+}
+/* Nueva identidad visual */
+
+.hero {
+  background: #F4F0E5;
+}
+
+.hero-art {
+  background: #DCEFE4;
+}
+
+.art-circle {
+  background: #A5D6BF;
+}
+
+.art-sun {
+  background: #E8C66A;
+}
+
+.art-stem {
+  background: #438B70;
+}
+
+.art-leaf {
+  background: #70BD9E;
+}
+
+.leaf-two {
+  background: #B8C9A9;
+}
+
+.about,
+.resources {
+  background: #E8F1E8;
+}
+
+.consult-panel {
+  background: #70BD9E;
+}
+
+.booking-card {
+  background: #438B70;
+}
+
+.course-feature {
+  background: #70BD9E;
+}
+
+.button-dark {
+  background: #438B70;
+  border-color: #438B70;
+}
+
+.button-dark:hover {
+  background: #D09F2F;
+  border-color: #D09F2F;
+}
+
+.eyebrow,
+.topic-list span {
+  color: #B96F45;
 }
