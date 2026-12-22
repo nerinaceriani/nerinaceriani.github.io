@@ -1,4 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap'); * { box-sizing: border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap');
+
+* { box-sizing: border-box; }
+
 :root {
   --ink: #35634F;
   --muted: #68776D;
@@ -11,8 +14,6 @@
   --maiz: #E8C66A;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "Open Sans", Arial, sans-serif;
-}
-  --serif: "Playfair Display", Georgia, serif; --sans: "DM Sans", Open, sans-serif;
 }
 html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); line-height: 1.65; }
@@ -124,42 +125,19 @@ h1 em { color: var(--olive); font-weight: 400; }
   .course-card { min-height: 270px; }
   .footer { flex-direction: column; align-items: flex-start; }
 }
-/* Detalles de color maíz y cobre */
+/* PALETA VISUAL DEFINITIVA */
 
-.eyebrow {
-  color: var(--clay);
+body {
+  background: var(--paper);
+  color: var(--ink);
 }
 
-.button-dark {
-  background: var(--ink);
-  border-color: var(--ink);
+.site-header {
+  background: var(--paper);
 }
-
-.button-dark:hover {
-  background: var(--clay);
-  border-color: var(--clay);
-}
-
-.art-sun {
-  background: var(--maiz);
-}
-
-.course-feature {
-  background: var(--ink);
-}
-
-.consult-panel {
-  background: var(--ink);
-}
-
-.nav a:hover,
-.text-link:hover {
-  color: var(--clay);
-}
-/* Nueva identidad visual */
 
 .hero {
-  background: #F4F0E5;
+  background: var(--cream);
 }
 
 .hero-art {
@@ -171,7 +149,7 @@ h1 em { color: var(--olive); font-weight: 400; }
 }
 
 .art-sun {
-  background: #E8C66A;
+  background: var(--maiz);
 }
 
 .art-stem {
@@ -179,11 +157,11 @@ h1 em { color: var(--olive); font-weight: 400; }
 }
 
 .art-leaf {
-  background: #70BD9E;
+  background: var(--olive);
 }
 
 .leaf-two {
-  background: #B8C9A9;
+  background: var(--sage);
 }
 
 .about,
@@ -192,7 +170,7 @@ h1 em { color: var(--olive); font-weight: 400; }
 }
 
 .consult-panel {
-  background: #70BD9E;
+  background: var(--olive);
 }
 
 .booking-card {
@@ -209,69 +187,20 @@ h1 em { color: var(--olive); font-weight: 400; }
 }
 
 .button-dark:hover {
-  background: #D09F2F;
-  border-color: #D09F2F;
+  background: var(--clay);
+  border-color: var(--clay);
 }
 
 .eyebrow,
 .topic-list span {
-  color: #B96F45;
-}
-/* PALETA DEFINITIVA */
-
-body {
-  background: #FBF9F2;
-  color: #35634F;
+  color: var(--clay);
 }
 
-.site-header {
-  background: #FBF9F2;
+.nav a:hover,
+.text-link:hover {
+  color: var(--clay);
 }
 
-.hero {
-  background: #F4F0E5;
-}
-
-.about,
-.resources {
-  background: #E8F1E8;
-}
-
-.consult-panel {
-  background: #70BD9E;
-}
-
-.booking-card {
+.footer {
   background: #438B70;
-}
-
-.course-feature {
-  background: #70BD9E;
-}
-
-.button-dark {
-  background: #438B70;
-  border-color: #438B70;
-}
-
-.button-dark:hover {
-  background: #D09F2F;
-  border-color: #D09F2F;
-}
-
-.eyebrow,
-.topic-list span {
-  color: #D09F2F;
-}
-
-.art-sun {
-  background: #E8C66A;
-}
-
-.art-leaf {
-  background: #70BD9E;
-}
-
-.leaf-two {
-  background: #B8C9A9;
 }
