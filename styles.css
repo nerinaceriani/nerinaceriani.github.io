@@ -97,7 +97,7 @@ h1 em { color: var(--olive); font-weight: 400; }
 .contact { text-align: center; }
 .contact > p:not(.eyebrow) { color: var(--muted); }
 .contact-actions { display: flex; justify-content: center; gap: 14px; margin-top: 28px; flex-wrap: wrap; }
-.footer { padding: 35px 7vw; background: #26352b; color: white; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.footer { padding: 35px 7vw; background: #35634F; color: white; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .footer .brand-subtitle, .footer p, .copyright { color: #c3cbbf; }
 .footer p { font: italic 13px var(--serif); margin: 0; }
 .copyright { font-size: 10px; }
@@ -216,4 +216,62 @@ h1 em { color: var(--olive); font-weight: 400; }
 .eyebrow,
 .topic-list span {
   color: #B96F45;
+}
+/* PALETA DEFINITIVA */
+
+body {
+  background: #FBF9F2;
+  color: #35634F;
+}
+
+.site-header {
+  background: #FBF9F2;
+}
+
+.hero {
+  background: #F4F0E5;
+}
+
+.about,
+.resources {
+  background: #E8F1E8;
+}
+
+.consult-panel {
+  background: #70BD9E;
+}
+
+.booking-card {
+  background: #438B70;
+}
+
+.course-feature {
+  background: #70BD9E;
+}
+
+.button-dark {
+  background: #438B70;
+  border-color: #438B70;
+}
+
+.button-dark:hover {
+  background: #D09F2F;
+  border-color: #D09F2F;
+}
+
+.eyebrow,
+.topic-list span {
+  color: #D09F2F;
+}
+
+.art-sun {
+  background: #E8C66A;
+}
+
+.art-leaf {
+  background: #70BD9E;
+}
+
+.leaf-two {
+  background: #B8C9A9;
 }
