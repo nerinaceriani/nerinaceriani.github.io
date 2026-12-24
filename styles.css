@@ -217,5 +217,9 @@ h3 {
 }
 
 .eyebrow {
-  font-family: "MaryKate", cursive !important;
+  font-family: "MaryKate", "Playfair Display", Georgia, serif !important;
+  font-size: 1.1rem;
+  font-weight: normal;
+  letter-spacing: 1px;
+  line-height: 1.5;
 }
