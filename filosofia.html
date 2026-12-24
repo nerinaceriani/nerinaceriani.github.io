@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filosofía y alimentación | Nerina Ceriani</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+
+  <main class="section-wrap" style="max-width: 950px; margin: 60px auto; padding: 24px;">
+
+    <a href="/">← Volver al inicio</a>
+
+    <p class="eyebrow">ESCRITOS Y REFLEXIONES</p>
+
+    <h1>Filosofía y alimentación</h1>
+
+    <p>
+      Un espacio para pensar la alimentación más allá de los nutrientes,
+      las recomendaciones y las prácticas cotidianas. Reflexiones sobre
+      el cuerpo, la salud, la naturaleza y nuestra forma de relacionarnos
+      con el mundo y con lo que comemos.
+    </p>
+
+    <div style="margin-top: 50px;">
+
+      {% for post in site.posts %}
+
+        <article style="padding: 25px 0; border-bottom: 1px solid var(--line);">
+
+          <p class="eyebrow">
+            {{ post.date | date: "%d/%m/%Y" }}
+          </p>
+
+          <h2>
+            <a href="{{ post.url }}">{{ post.title }}</a>
+          </h2>
+
+          <p>{{ post.excerpt }}</p>
+
+          <a href="{{ post.url }}">Leer texto completo →</a>
+
+        </article>
+
+      {% endfor %}
+
+    </div>
+
+    <p style="margin-top: 50px;">
+      <a href="/">Volver al inicio</a>
+    </p>
+
+  </main>
+
+</body>
+</html>
