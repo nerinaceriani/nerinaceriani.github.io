@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap');
-@import url('https://fonts.cdnfonts.com/css/marykate');
+
 * { box-sizing: border-box; }
 
 :root {
@@ -210,11 +210,18 @@ h2,
 h3 {
   font-family: "Playfair Display", Georgia, serif !important;
 }
+
 .eyebrow {
-  font-family: "MaryKate", "Playfair Display", Georgia, serif !important;
-  font-size: 1.2rem !important;
-  font-weight: normal;
-  text-transform: none;
-  letter-spacing: 1px;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
   line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", Georgia, serif !important;
 }
