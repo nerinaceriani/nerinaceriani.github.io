@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap');
-
+@import url('https://fonts.cdnfonts.com/css/marykate');
 * { box-sizing: border-box; }
 
 :root {
@@ -12,7 +12,7 @@
   --clay: #D09F2F;
   --line: #D9DDD2;
   --maiz: #E8C66A;
-  --serif: "Playfair Display", Georgia, serif;
+  --serif: "MaryKate", cursive;
   --sans: "Open Sans", Arial, sans-serif;
 }
 html { scroll-behavior: smooth; }
