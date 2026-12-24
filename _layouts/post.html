@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | Nerina Ceriani</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <main class="section-wrap" style="max-width: 850px; margin: 60px auto; padding: 24px;">
+    <a href="/filosofia.html">← Filosofía y alimentación</a>
+
+    <p class="eyebrow">FILOSOFÍA Y ALIMENTACIÓN</p>
+
+    <h1>{{ page.title }}</h1>
+
+    <p>{{ page.date | date: "%d/%m/%Y" }}</p>
+
+    <article>
+      {{ content }}
+    </article>
+
+    <p style="margin-top: 50px;">
+      <a href="/filosofia.html">Volver a todos los escritos</a>
+    </p>
+  </main>
+</body>
+</html>
