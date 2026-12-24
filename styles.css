@@ -204,3 +204,9 @@ body {
 .footer {
   background: #438B70;
 }
+.eyebrow {
+  font-family: "MaryKate", cursive;
+  font-weight: normal;
+  text-transform: none;
+  letter-spacing: 1px;
+}
