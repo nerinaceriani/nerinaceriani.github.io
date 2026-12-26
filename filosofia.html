@@ -5,54 +5,216 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>Filosofía y alimentación | Nerina Ceriani</title>
+
+  <meta name="description" content="Reflexiones y escritos sobre alimentación, cuerpo, salud, naturaleza y nuestra relación con el mundo. Por Nerina Ceriani, Licenciada en Nutrición.">
+
   <link rel="stylesheet" href="/styles.css">
+
+  <style>
+    .philosophy-page {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 55px 28px 90px;
+    }
+
+    .philosophy-back {
+      display: inline-block;
+      color: #438B70;
+      text-decoration: none;
+      margin-bottom: 65px;
+      font-size: 0.9rem;
+    }
+
+    .philosophy-intro {
+      max-width: 720px;
+      margin-bottom: 65px;
+    }
+
+    .philosophy-label {
+      color: #D09F2F;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      margin-bottom: 20px;
+    }
+
+    .philosophy-title {
+      font-family: "Playfair Display", Georgia, serif;
+      color: #35634F;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 500;
+      line-height: 1.15;
+      margin-bottom: 25px;
+    }
+
+    .philosophy-description {
+      color: #68776D;
+      font-size: 1.05rem;
+      line-height: 1.9;
+      max-width: 680px;
+    }
+
+    .writings-heading {
+      border-bottom: 1px solid #D9DDD2;
+      padding-bottom: 18px;
+      margin-bottom: 10px;
+      color: #35634F;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.8rem;
+      font-weight: 500;
+    }
+
+    .writing-card {
+      padding: 30px 0;
+      border-bottom: 1px solid #D9DDD2;
+    }
+
+    .writing-date {
+      color: #D09F2F;
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .writing-title {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 500;
+      line-height: 1.35;
+      margin-bottom: 12px;
+    }
+
+    .writing-title a {
+      color: #35634F;
+      text-decoration: none;
+    }
+
+    .writing-title a:hover {
+      color: #438B70;
+    }
+
+    .writing-excerpt {
+      color: #68776D;
+      font-size: 0.98rem;
+      line-height: 1.8;
+      max-width: 750px;
+      margin-bottom: 15px;
+    }
+
+    .writing-link {
+      color: #438B70;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .writing-link:hover {
+      color: #D09F2F;
+    }
+
+    .no-writings {
+      color: #68776D;
+      padding: 30px 0;
+      line-height: 1.8;
+    }
+
+    .philosophy-footer {
+      margin-top: 70px;
+    }
+
+    .philosophy-footer a {
+      color: #438B70;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      .philosophy-page {
+        padding: 35px 22px 65px;
+      }
+
+      .philosophy-back {
+        margin-bottom: 45px;
+      }
+
+      .philosophy-intro {
+        margin-bottom: 50px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-  <main class="section-wrap" style="max-width: 950px; margin: 60px auto; padding: 24px;">
+  <main class="philosophy-page">
 
-    <a href="/">← Volver al inicio</a>
+    <a class="philosophy-back" href="/">
+      ← Volver al inicio
+    </a>
 
-    <p class="eyebrow">ESCRITOS Y REFLEXIONES</p>
+    <header class="philosophy-intro">
 
-    <h1>Filosofía y alimentaci<span style="font-family: 'Playfair Display', Georgia, serif;">ó</span>n</h1>
+      <p class="philosophy-label">
+        MIS ESCRITOS Y REFLEXIONES
+      </p>
 
-    <p>
-      Un espacio para pensar la alimentación más allá de los nutrientes,
-      las recomendaciones y las prácticas cotidianas. Reflexiones sobre
-      el cuerpo, la salud, la naturaleza y nuestra forma de relacionarnos
-      con el mundo y con lo que comemos.
-    </p>
+      <h1 class="philosophy-title">
+        Filosofía y alimentación
+      </h1>
 
-    <div style="margin-top: 50px;">
+      <p class="philosophy-description">
+        Un espacio para (RE)pensar la alimentación más allá de los nutrientes,
+        las recomendaciones y las prácticas cotidianas. Reflexiones sobre
+        el cuerpo, la salud, la naturaleza y nuestra forma de relacionarnos
+        con el mundo y con lo que comemos.
+      </p>
+
+    </header>
+
+    <section>
+
+      <h2 class="writings-heading">
+        Todos los escritos
+      </h2>
 
       {% for post in site.posts %}
 
-        <article style="padding: 25px 0; border-bottom: 1px solid var(--line);">
+        <article class="writing-card">
 
-          <p class="eyebrow">
+          <p class="writing-date">
             {{ post.date | date: "%d/%m/%Y" }}
           </p>
 
-          <h2>
-            <a href="{{ post.url }}">{{ post.title }}</a>
-          </h2>
+          <h3 class="writing-title">
+            <a href="{{ post.url }}">
+              {{ post.title }}
+            </a>
+          </h3>
 
-          <p>{{ post.excerpt }}</p>
+          <div class="writing-excerpt">
+            {{ post.excerpt }}
+          </div>
 
-          <a href="{{ post.url }}">Leer texto completo →</a>
+          <a class="writing-link" href="{{ post.url }}">
+            Leer texto completo →
+          </a>
 
         </article>
 
+      {% else %}
+
+        <p class="no-writings">
+          Próximamente vas a encontrar acá nuevos escritos y reflexiones.
+        </p>
+
       {% endfor %}
 
-    </div>
+    </section>
 
-    <p style="margin-top: 50px;">
-      <a href="/">Volver al inicio</a>
-    </p>
+    <footer class="philosophy-footer">
+      <a href="/">← Volver al inicio</a>
+    </footer>
 
   </main>
 
