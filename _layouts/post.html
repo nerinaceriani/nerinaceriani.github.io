@@ -3,27 +3,123 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>{{ page.title }} | Nerina Ceriani</title>
+
+  <meta name="description" content="{{ page.excerpt | strip_html | strip_newlines | escape }}">
+
   <link rel="stylesheet" href="/styles.css">
+
+  <style>
+    .post-page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 55px 25px 90px;
+    }
+
+    .post-back {
+      display: inline-block;
+      color: #438B70;
+      text-decoration: none;
+      margin-bottom: 65px;
+      font-size: 0.9rem;
+    }
+
+    .post-label {
+      color: #D09F2F;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .post-title {
+      font-family: "Playfair Display", Georgia, serif;
+      color: #35634F;
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      line-height: 1.2;
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+
+    .post-date {
+      color: #68776D;
+      font-size: 0.9rem;
+      margin-bottom: 50px;
+    }
+
+    .post-content {
+      color: #46574C;
+      font-family: "Open Sans", Arial, sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.9;
+    }
+
+    .post-content p {
+      margin-bottom: 25px;
+    }
+
+    .post-content h2,
+    .post-content h3 {
+      font-family: "Playfair Display", Georgia, serif;
+      color: #35634F;
+      margin: 45px 0 18px;
+      line-height: 1.3;
+    }
+
+    .post-content a {
+      color: #438B70;
+    }
+
+    .post-footer {
+      border-top: 1px solid #D9DDD2;
+      margin-top: 65px;
+      padding-top: 30px;
+    }
+
+    .post-footer a {
+      color: #438B70;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      .post-page {
+        padding: 35px 22px 65px;
+      }
+
+      .post-back {
+        margin-bottom: 45px;
+      }
+    }
+  </style>
 </head>
 
 <body>
-  <main class="section-wrap" style="max-width: 850px; margin: 60px auto; padding: 24px;">
-    <a href="/filosofia/">← Filosofía y alimentación</a>
 
-    <p class="eyebrow">FILOSOFÍA Y ALIMENTACIÓN</p>
+  <main class="post-page">
 
-    <h1>{{ page.title }}</h1>
+    <a class="post-back" href="/filosofia/">
+      ← Filosofía y alimentación
+    </a>
 
-    <p>{{ page.date | date: "%d/%m/%Y" }}</p>
+    <p class="post-label">ESCRITOS Y REFLEXIONES</p>
 
-    <article>
+    <h1 class="post-title">{{ page.title }}</h1>
+
+    <p class="post-date">
+      {{ page.date | date: "%d/%m/%Y" }}
+    </p>
+
+    <article class="post-content">
       {{ content }}
     </article>
 
-    <p style="margin-top: 50px;">
-      <a href="/filosofia/">Volver a todos los escritos</a>
-    </p>
+    <div class="post-footer">
+      <a href="/filosofia/">← Volver a todos los escritos</a>
+    </div>
+
   </main>
+
 </body>
 </html>
